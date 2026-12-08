@@ -1,2 +1,1 @@
-# THC-sRI-CCSD
-git for THC-sRI-CCSD
+python test.py
