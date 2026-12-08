@@ -112,7 +112,7 @@ class CCSDInput:
     m_print: int = 0
     m_debug: int = 0
     cpu_offload: bool = True
-    use_compile: bool = True        # torch.compile the update_t2/update_r2 chunk bodies (inductor -> Triton on CUDA); no-op on CPU
+    use_compile: bool = False       # torch.compile the update_t2/update_r2 chunk bodies (inductor -> Triton on CUDA); no-op on CPU
     compile_min_ninterp: int = 1000 # skip torch.compile below this rank (measured: eager wins at ninterp 692, compile wins at 1383)
     ninterp_block: int = 0
     ninterp_mem_frac: float = 0.5   # CUDA auto-block: fraction of free VRAM after reserving live buffers
